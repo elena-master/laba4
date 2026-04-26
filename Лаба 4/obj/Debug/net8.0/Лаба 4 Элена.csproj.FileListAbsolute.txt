@@ -1,0 +1,28 @@
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/bin/Debug/net8.0/Лаба 4 Элена
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/bin/Debug/net8.0/Лаба 4 Элена.deps.json
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/bin/Debug/net8.0/Лаба 4 Элена.runtimeconfig.json
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/bin/Debug/net8.0/Лаба 4 Элена.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/bin/Debug/net8.0/Лаба 4 Элена.pdb
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.AssemblyInfoInputs.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.AssemblyInfo.cs
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.csproj.CoreCompileInputs.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/refint/Лаба 4 Элена.dll
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.pdb
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/Лаба 4 Элена.genruntimeconfig.cache
+/home/ubuntu/Рабочий стол/Лабы алгоритмы/Лаба 4 Элена/obj/Debug/net8.0/ref/Лаба 4 Элена.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\bin\Debug\net8.0\Лаба 4 Элена.exe
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\bin\Debug\net8.0\Лаба 4 Элена.deps.json
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\bin\Debug\net8.0\Лаба 4 Элена.runtimeconfig.json
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\bin\Debug\net8.0\Лаба 4 Элена.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\bin\Debug\net8.0\Лаба 4 Элена.pdb
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.AssemblyInfo.cs
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\refint\Лаба 4 Элена.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.pdb
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\Лаба 4 Элена.genruntimeconfig.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4 Элена\obj\Debug\net8.0\ref\Лаба 4 Элена.dll

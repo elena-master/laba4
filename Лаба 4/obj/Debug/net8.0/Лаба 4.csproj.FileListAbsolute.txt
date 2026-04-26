@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\bin\Debug\net8.0\Лаба 4.exe
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\bin\Debug\net8.0\Лаба 4.deps.json
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\bin\Debug\net8.0\Лаба 4.runtimeconfig.json
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\bin\Debug\net8.0\Лаба 4.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\bin\Debug\net8.0\Лаба 4.pdb
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.AssemblyInfo.cs
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\refint\Лаба 4.dll
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.pdb
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\Лаба 4.genruntimeconfig.cache
+C:\Users\DELL\Desktop\лабыыыы\Лаба 4\obj\Debug\net8.0\ref\Лаба 4.dll
